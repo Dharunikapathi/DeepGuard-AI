@@ -1,0 +1,29 @@
+# Node dependencies
+node_modules/
+dist/
+build/
+*.local
+
+# Python virtual environments & environment variables
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# Python compiler caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Model Checkpoints
+*.pth
+
+# IDE configurations & caches
+.vscode/
+.idea/
+.DS_Store
+
+# Local logs
+*.log
